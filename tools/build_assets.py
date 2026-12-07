@@ -184,60 +184,9 @@ def build_button(theme, slug, label, icon, primary):
     d.save(f"btn-{slug}-{theme}.svg")
 
 
-# ---------------------------------------------------------------- stack ----
-# Names with a bundled brand icon get it; others (research tools) get an accent dot.
-STACK = [("Research · AI", "brain", ["Python", "PyTorch", "OpenCV", "Hugging Face", "ProcTHOR", "DeepLabCut"]),
-         ("Web · Cloud", "layers", ["React", "TypeScript", "Node.js", "Express", "MongoDB", "AWS", "Docker"]),
-         ("Tools", "code-xml", ["Jupyter", "Gradio", "Linux", "Git", "Java"])]
-
-
-def build_stack(theme):
-    t = T[theme]
-    W, M, LW, CH, GX, PAD = 1200, 30, 210, 42, 10, 26
-    x_max = W - M
-    rows, y = [], PAD
-    for label, icon, names in STACK:  # lay out first to know the height
-        x, gy0, placed = M + LW, y, []
-        for name in names:
-            w = 14 + 20 + 9 + measure(name, 16, "med") + 15
-            assert x + w <= x_max, (label, name)  # one row per group keeps the grid tidy
-
-            placed.append((name, x, y, w))
-            x += w + GX
-        rows.append((label, icon, gy0, placed))
-        y += CH + PAD * 2
-    H = y - PAD
-    d = Doc(W, H, "Stack: " + " / ".join(f"{lb}: {', '.join(ns)}" for lb, _, ns in STACK))
-    d.add(f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="20" fill="{t["card"]}" '
-          f'stroke="{t["border"]}" stroke-width="1.5"/>')
-    for k, (label, icon, gy0, placed) in enumerate(rows):
-        if k:
-            d.add(f'<line x1="{M}" x2="{W - M}" y1="{gy0 - PAD}" y2="{gy0 - PAD}" stroke="{t["border"]}"/>')
-        d.add(lucide(icon, M, gy0 + 11, 20, t["accent"]))
-        s_, _ = d.text(label, M + 30, gy0 + 27, 17, "semi", t["fg"])
-        d.add(s_)
-        for name, x, cy, w in placed:
-            d.add(f'<rect x="{x:.1f}" y="{cy}" width="{w:.1f}" height="{CH}" rx="10" fill="{t["chip"]}" '
-                  f'stroke="{t["chip_border"]}"/>')
-            ic = ICONS["brands"].get(name)
-            if ic:
-                color = "#" + ic["hex"]
-                lum = sum(wt * int(color[i:i + 2], 16) for wt, i in zip((0.2126, 0.7152, 0.0722), (1, 3, 5)))
-                if theme == "dark" and lum < 70:
-                    color = t["fg"]
-                d.add(f'<path transform="translate({x + 14:.1f} {cy + 11}) scale({20 / 24:.4f})" '
-                      f'd="{ic["path"]}" fill="{color}"/>')
-            else:
-                d.add(f'<circle cx="{x + 24:.1f}" cy="{cy + CH / 2}" r="5" fill="{t["node2"]}"/>')
-            s_, _ = d.text(name, x + 43, cy + 27, 16, "med", t["fg"])
-            d.add(s_)
-    d.save(f"stack-{theme}.svg")
-
-
 if __name__ == "__main__":
     for theme in ("light", "dark"):
         build_button(theme, "portfolio", "Portfolio", "globe", True)
         build_button(theme, "lab", "iNES Lab", "microscope", False)
-        build_button(theme, "email", "tyui3024@icloud.com", "mail", False)
-        build_stack(theme)
+        build_button(theme, "email", "tyui3024@gachon.ac.kr", "mail", False)
     print(len(os.listdir(OUT)), "files")
