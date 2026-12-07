@@ -15,7 +15,6 @@ needs: pip install fonttools uharfbuzz
        icons: Lucide (ISC) and simple-icons (CC0) paths bundled in tools/icons.json
 """
 import json
-import math
 import os
 import sys
 
@@ -162,72 +161,6 @@ def shadow_def(d, t):
     return ""
 
 
-# --------------------------------------------------------------- header ----
-def build_header(theme):
-    t = T[theme]
-    W, H = 1200, 400
-    d = Doc(W, H, "Hojin Shin (신호진) · Undergraduate Researcher, iNES Lab, Gachon University")
-    d.defs.append(f'<clipPath id="fr"><rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="24"/></clipPath>')
-    for i, (c, op) in enumerate(t["blobs"]):
-        d.defs.append(f'<radialGradient id="m{i}"><stop offset="0" stop-color="{c}" stop-opacity="{op}"/>'
-                      f'<stop offset="1" stop-color="{c}" stop-opacity="0"/></radialGradient>')
-    d.defs.append(f'<pattern id="gp" width="40" height="40" patternUnits="userSpaceOnUse" x="20" y="20">'
-                  f'<path d="M40 0H0V40" fill="none" stroke="{t["grid"]}" stroke-opacity="{t["grid_op"]}"/></pattern>')
-    d.defs.append('<linearGradient id="gf" x1="0" x2="1"><stop offset=".38" stop-color="#fff" stop-opacity="0"/>'
-                  '<stop offset=".8" stop-color="#fff" stop-opacity="1"/></linearGradient>'
-                  f'<mask id="gm"><rect width="{W}" height="{H}" fill="url(#gf)"/></mask>')
-    o = t["orb"]
-    d.defs.append(f'<radialGradient id="ob" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="{o[0]}"/>'
-                  f'<stop offset=".35" stop-color="{o[1]}"/><stop offset=".75" stop-color="{o[2]}"/>'
-                  f'<stop offset="1" stop-color="{o[3]}"/></radialGradient>'
-                  f'<radialGradient id="og"><stop offset="0" stop-color="{o[1]}" stop-opacity=".45"/>'
-                  f'<stop offset="1" stop-color="{o[1]}" stop-opacity="0"/></radialGradient>')
-    cx, cy = 1000, 205
-    d.add('<g clip-path="url(#fr)">', f'<rect width="{W}" height="{H}" fill="{t["bg"]}"/>',
-          '<ellipse cx="985" cy="105" rx="430" ry="320" fill="url(#m0)"/>',
-          '<ellipse cx="1160" cy="370" rx="380" ry="290" fill="url(#m1)"/>',
-          '<ellipse cx="740" cy="430" rx="340" ry="230" fill="url(#m2)"/>',
-          f'<rect width="{W}" height="{H}" fill="url(#gp)" mask="url(#gm)"/>',
-          f'<circle cx="{cx}" cy="{cy}" r="215" fill="url(#og)"/>')
-    rings = [(150, 1.0, 70, [(-40, 5.5, t["accent"])]),
-             (205, 0.7, 110, [(150, 4.5, t["node2"])]),
-             (262, 0.45, 160, [(250, 4, t["node3"]), (35, 3.5, t["ring"])])]
-    for r, op, dur, nodes in rings:
-        g = [f'<g><circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{t["ring"]}" '
-             f'stroke-opacity="{t["ring_op"] * op:.3f}" stroke-width="1.3"/>']
-        g += [f'<circle cx="{cx + r * math.cos(math.radians(a)):.1f}" '
-              f'cy="{cy + r * math.sin(math.radians(a)):.1f}" r="{nr}" fill="{nc}"/>'
-              for a, nr, nc in nodes]
-        g.append(f'<animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy}" '
-                 f'to="360 {cx} {cy}" dur="{dur}s" repeatCount="indefinite"/></g>')
-        d.add(*g)
-    d.add(f'<circle cx="{cx}" cy="{cy}" r="112" fill="url(#ob)"/>',
-          f'<ellipse cx="{cx - 38}" cy="{cy - 46}" rx="36" ry="22" fill="#fff" fill-opacity=".22" '
-          f'transform="rotate(-30 {cx - 38} {cy - 46})"/>')
-
-    # text block
-    d.add(f'<circle cx="69" cy="91" r="4.5" fill="{t["accent"]}"/>')
-    lab, _ = d.text("UNDERGRADUATE RESEARCHER", 84, 97, 15, "mono", t["muted"], ls=2.2)
-    name, nw = d.text("Hojin Shin", 60, 194, 86, "display", t["fg"], ls=-3.2)
-    ko, kw = d.text("신호진", 60 + nw + 24, 194, 36, "semi", t["muted"])
-    aff, _ = d.text("iNES Lab · Gachon University", 64, 248, 26, "med", t["fg2"])
-    d.add(lab, name, ko, aff)
-    assert 60 + nw + 24 + kw < 740, nw
-    x = 64
-    for label, dot in [("Prosthetic Vision", t["accent"]), ("Computer Vision", t["node2"]),
-                       ("Human-centered AI", t["node3"])]:
-        tw = measure(label, 17, "med")
-        w = 18 + 8 + 10 + tw + 18
-        d.add(f'<rect x="{x}" y="288" width="{w:.1f}" height="40" rx="20" fill="{t["chip"]}" fill-opacity=".85" '
-              f'stroke="{t["chip_border"]}"/>', f'<circle cx="{x + 22}" cy="308" r="4" fill="{dot}"/>')
-        s, _ = d.text(label, x + 36, 314, 17, "med", t["fg2"])
-        d.add(s)
-        x += w + 10
-    d.add("</g>", f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="24" fill="none" '
-                  f'stroke="{t["border"]}" stroke-width="1.5"/>')
-    d.save(f"header-{theme}.svg")
-
-
 # -------------------------------------------------------------- buttons ----
 def build_button(theme, slug, label, icon, primary):
     t = T[theme]
@@ -251,127 +184,94 @@ def build_button(theme, slug, label, icon, primary):
     d.save(f"btn-{slug}-{theme}.svg")
 
 
-# ----------------------------------------------------------- step cards ----
+# ------------------------------------------------------------- pipeline ----
 STEPS = [("box", "장면 데이터", ["ProcTHOR 실내,", "SANPO 실외 보행"]),
          ("tags", "중요도 라벨", ["사람이 매긴 중요도로", "모델을 학습"]),
          ("sliders-horizontal", "예산 안에서 배분", ["제한된 해상도 안에서", "남길 정보를 선택"]),
          ("scan-eye", "표현과 평가", ["인공 시각으로 그리고", "행동 실험으로 검증"])]
 
 
-def build_step(theme, i):
+def build_pipeline(theme):
     t = T[theme]
-    icon, title, sub = STEPS[i]
-    M, CW, CH = 6, 260, 200
-    W, H = CW + 2 * M, CH + 2 * M
-    d = Doc(W, H, f"{i + 1:02d} {title}: {' '.join(sub)}")
+    W, M, GAP = 1200, 8, 34
+    CW, CH = (W - 2 * M - 3 * GAP) / 4, 176
+    H = CH + 2 * M
+    d = Doc(W, H, "연구 흐름: " + " → ".join(f"{s[1]}({' '.join(s[2])})" for s in STEPS))
     f = shadow_def(d, t)
-    d.add(f'<rect x="{M}" y="{M}" width="{CW}" height="{CH}" rx="16" fill="{t["card"]}" stroke="{t["border"]}" '
-          f'stroke-width="1.3"{f}/>',
-          f'<rect x="{M + 20}" y="{M + 20}" width="42" height="42" rx="11" fill="{t["accent"]}" '
-          f'fill-opacity="{t["tint"]}"/>', lucide(icon, M + 30, M + 30, 22, t["accent"]))
-    n, _ = d.text(f"{i + 1:02d}", M + CW - 20, M + 46, 16, "mono", t["muted"], "end")
-    ti, tw = d.text(title, M + 20, M + 110, 26, "bold", t["fg"])
-    d.add(n, ti)
-    assert tw < CW - 36, (title, tw)
-    for k, line in enumerate(sub):
-        s, w = d.text(line, M + 20, M + 144 + k * 27, 19, "reg", t["muted"])
-        assert w < CW - 36, (line, w)
-        d.add(s)
-    d.save(f"step-{i + 1}-{theme}.svg")
-
-
-# ---------------------------------------------------------------- cards ----
-CARDS = [
-    ("dalm", "DALM", "2026 · 진행 중 · 5인 팀 · AI 파트",
-     ["서로 다른 사람의 사진에서 우연히 닮은 순간을", "찾아 엽서로 주고받는 앱"],
-     ["Flutter", "FastAPI", "AI 사진 매칭"], "rose", "images"),
-    ("gradroad", "GradRoad", "2026 · 4인 팀 · 로드맵 생성",
-     ["선수과목 그래프로 졸업까지의", "수강 로드맵을 짜 주는 웹"],
-     ["Python", "위상정렬", "백트래킹"], "emerald", "route"),
-    ("korean-qa", "한국어 QA", "2025 · 개인 · NLP",
-     ["KLUE-MRC로 kcbert-base를 파인튜닝한", "한국어 질의응답 데모"],
-     ["PyTorch", "Hugging Face", "Gradio"], "violet", "message-circle-question-mark"),
-    ("guestbook", "서버리스 방명록", "2025 · 개인 · 클라우드",
-     ["부정적인 글은 감정 분석으로 걸러 두는", "AWS 서버리스 방명록"],
-     ["Lambda", "DynamoDB", "Comprehend"], "orange", "cloud"),
-    ("polioo", "Polioo", "2025 · 4인 팀 · 백엔드",
-     ["입력한 내용으로 포트폴리오 페이지를 만들어", "S3에 바로 배포해 주는 서비스"],
-     ["Node.js", "MongoDB", "S3"], "blue", "layout-template"),
-    ("galaxy-defender", "Galaxy Defender", "2025 · 개인 · 게임",
-     ["보스 탄막 패턴과 무한 스테이지가 있는", "Java Swing 종스크롤 슈팅 게임"],
-     ["Java", "Swing"], "cyan", "rocket"),
-]
-
-
-def build_card(theme, slug, title, meta, desc, tags, accent, icon):
-    t = T[theme]
-    a = acc(accent, theme)
-    M, CW, CH = 8, 540, 236
-    W, H = CW + 2 * M, CH + 2 * M
-    d = Doc(W, H, f"{title}: {' '.join(desc)}")
-    f = shadow_def(d, t)
-    d.add(f'<rect x="{M}" y="{M}" width="{CW}" height="{CH}" rx="16" fill="{t["card"]}" stroke="{t["border"]}" '
-          f'stroke-width="1.3"{f}/>',
-          f'<rect x="{M + 24}" y="{M + 24}" width="50" height="50" rx="13" fill="{a}" fill-opacity="{t["tint"]}"/>',
-          lucide(icon, M + 36, M + 36, 26, a),
-          lucide("arrow-up-right", M + CW - 44, M + 26, 20, t["muted"], 2))
-    ti, _ = d.text(title, M + 90, M + 52, 25, "bold", t["fg"])
-    me, _ = d.text(meta, M + 90, M + 77, 15, "reg", t["muted"])
-    d.add(ti, me)
-    for k, line in enumerate(desc):
-        s, w = d.text(line, M + 24, M + 128 + k * 28, 18.5, "reg", t["fg2"])
-        assert w < CW - 48, (slug, line, w)
-        d.add(s)
-    x = M + 24
-    for tag in tags:
-        tw = measure(tag, 14, "med")
-        w = tw + 24
-        d.add(f'<rect x="{x}" y="{M + 178}" width="{w:.1f}" height="30" rx="8" fill="{t["chip"]}" '
-              f'stroke="{t["chip_border"]}"/>')
-        s, _ = d.text(tag, x + 12, M + 198, 14, "med", t["fg2"])
-        d.add(s)
-        x += w + 8
-    d.save(f"card-{slug}-{theme}.svg")
+    for i, (icon, title, sub) in enumerate(STEPS):
+        x0 = M + i * (CW + GAP)
+        d.add(f'<rect x="{x0:.1f}" y="{M}" width="{CW:.1f}" height="{CH}" rx="16" fill="{t["card"]}" '
+              f'stroke="{t["border"]}" stroke-width="1.3"{f}/>',
+              f'<rect x="{x0 + 20:.1f}" y="{M + 20}" width="40" height="40" rx="11" fill="{t["accent"]}" '
+              f'fill-opacity="{t["tint"]}"/>', lucide(icon, x0 + 30, M + 30, 20, t["accent"]))
+        n, _ = d.text(f"{i + 1:02d}", x0 + CW - 20, M + 45, 15, "mono", t["muted"], "end")
+        ti, tw = d.text(title, x0 + 20, M + 98, 23, "bold", t["fg"])
+        assert tw < CW - 36, (title, tw)
+        d.add(n, ti)
+        for k, line in enumerate(sub):
+            s_, w = d.text(line, x0 + 20, M + 130 + k * 25, 17, "reg", t["muted"])
+            assert w < CW - 36, (line, w)
+            d.add(s_)
+        if i < len(STEPS) - 1:
+            d.add(lucide("arrow-right", x0 + CW + GAP / 2 - 9, M + CH / 2 - 9, 18, t["muted"], 2))
+    d.save(f"pipeline-{theme}.svg")
 
 
 # ---------------------------------------------------------------- stack ----
-STACK = ["Python", "PyTorch", "OpenCV", "Hugging Face", "Jupyter", "Gradio",
-         "Node.js", "Express", "MongoDB", "AWS", "Docker", "Linux",
-         "React", "TypeScript", "Java", "Git"]
+# Names with a bundled brand icon get it; others (research tools) get an accent dot.
+STACK = [("Research · AI", "brain", ["Python", "PyTorch", "OpenCV", "Hugging Face", "ProcTHOR", "DeepLabCut"]),
+         ("Web · Cloud", "layers", ["React", "TypeScript", "Node.js", "Express", "MongoDB", "AWS", "Docker"]),
+         ("Tools", "code-xml", ["Jupyter", "Gradio", "Linux", "Git", "Java"])]
 
 
-def slugify(name):
-    return name.lower().replace(" ", "-").replace(".", "")
-
-
-def build_chip(theme, name):
+def build_stack(theme):
     t = T[theme]
-    ic = ICONS["brands"][name]
-    color = "#" + ic["hex"]
-    lum = sum(w * int(color[i:i + 2], 16) for w, i in zip((0.2126, 0.7152, 0.0722), (1, 3, 5)))
-    if theme == "dark" and lum < 70:
-        color = t["fg"]
-    H = 44
-    tw = measure(name, 17, "med")
-    W = round(14 + 20 + 9 + tw + 16) + 2
-    d = Doc(W, H, name)
-    d.add(f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="10" fill="{t["card"]}" '
-          f'stroke="{t["border"]}" stroke-width="1.2"/>',
-          f'<path transform="translate(15 12) scale({20 / 24:.4f})" d="{ic["path"]}" fill="{color}"/>')
-    s, _ = d.text(name, 44, 28.5, 17, "med", t["fg"])
-    d.add(s)
-    d.save(f"chip-{slugify(name)}-{theme}.svg")
+    W, M, LW, CH, GX, PAD = 1200, 30, 210, 42, 10, 26
+    x_max = W - M
+    rows, y = [], PAD
+    for label, icon, names in STACK:  # lay out first to know the height
+        x, gy0, placed = M + LW, y, []
+        for name in names:
+            w = 14 + 20 + 9 + measure(name, 16, "med") + 15
+            assert x + w <= x_max, (label, name)  # one row per group keeps the grid tidy
+
+            placed.append((name, x, y, w))
+            x += w + GX
+        rows.append((label, icon, gy0, placed))
+        y += CH + PAD * 2
+    H = y - PAD
+    d = Doc(W, H, "Stack: " + " / ".join(f"{lb}: {', '.join(ns)}" for lb, _, ns in STACK))
+    d.add(f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="20" fill="{t["card"]}" '
+          f'stroke="{t["border"]}" stroke-width="1.5"/>')
+    for k, (label, icon, gy0, placed) in enumerate(rows):
+        if k:
+            d.add(f'<line x1="{M}" x2="{W - M}" y1="{gy0 - PAD}" y2="{gy0 - PAD}" stroke="{t["border"]}"/>')
+        d.add(lucide(icon, M, gy0 + 11, 20, t["accent"]))
+        s_, _ = d.text(label, M + 30, gy0 + 27, 17, "semi", t["fg"])
+        d.add(s_)
+        for name, x, cy, w in placed:
+            d.add(f'<rect x="{x:.1f}" y="{cy}" width="{w:.1f}" height="{CH}" rx="10" fill="{t["chip"]}" '
+                  f'stroke="{t["chip_border"]}"/>')
+            ic = ICONS["brands"].get(name)
+            if ic:
+                color = "#" + ic["hex"]
+                lum = sum(wt * int(color[i:i + 2], 16) for wt, i in zip((0.2126, 0.7152, 0.0722), (1, 3, 5)))
+                if theme == "dark" and lum < 70:
+                    color = t["fg"]
+                d.add(f'<path transform="translate({x + 14:.1f} {cy + 11}) scale({20 / 24:.4f})" '
+                      f'd="{ic["path"]}" fill="{color}"/>')
+            else:
+                d.add(f'<circle cx="{x + 24:.1f}" cy="{cy + CH / 2}" r="5" fill="{t["node2"]}"/>')
+            s_, _ = d.text(name, x + 43, cy + 27, 16, "med", t["fg"])
+            d.add(s_)
+    d.save(f"stack-{theme}.svg")
 
 
 if __name__ == "__main__":
     for theme in ("light", "dark"):
-        build_header(theme)
         build_button(theme, "portfolio", "Portfolio", "globe", True)
+        build_button(theme, "lab", "iNES Lab", "microscope", False)
         build_button(theme, "email", "tyui3024@icloud.com", "mail", False)
-        for i in range(len(STEPS)):
-            build_step(theme, i)
-        for c in CARDS:
-            build_card(theme, *c)
-        for n in STACK:
-            build_chip(theme, n)
+        build_pipeline(theme)
+        build_stack(theme)
     print(len(os.listdir(OUT)), "files")
