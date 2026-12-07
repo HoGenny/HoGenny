@@ -184,39 +184,6 @@ def build_button(theme, slug, label, icon, primary):
     d.save(f"btn-{slug}-{theme}.svg")
 
 
-# ------------------------------------------------------------- pipeline ----
-STEPS = [("box", "장면 데이터", ["ProcTHOR 실내,", "SANPO 실외 보행"]),
-         ("tags", "중요도 라벨", ["사람이 매긴 중요도로", "모델을 학습"]),
-         ("sliders-horizontal", "예산 안에서 배분", ["제한된 해상도 안에서", "남길 정보를 선택"]),
-         ("scan-eye", "표현과 평가", ["인공 시각으로 그리고", "행동 실험으로 검증"])]
-
-
-def build_pipeline(theme):
-    t = T[theme]
-    W, M, GAP = 1200, 8, 34
-    CW, CH = (W - 2 * M - 3 * GAP) / 4, 176
-    H = CH + 2 * M
-    d = Doc(W, H, "연구 흐름: " + " → ".join(f"{s[1]}({' '.join(s[2])})" for s in STEPS))
-    f = shadow_def(d, t)
-    for i, (icon, title, sub) in enumerate(STEPS):
-        x0 = M + i * (CW + GAP)
-        d.add(f'<rect x="{x0:.1f}" y="{M}" width="{CW:.1f}" height="{CH}" rx="16" fill="{t["card"]}" '
-              f'stroke="{t["border"]}" stroke-width="1.3"{f}/>',
-              f'<rect x="{x0 + 20:.1f}" y="{M + 20}" width="40" height="40" rx="11" fill="{t["accent"]}" '
-              f'fill-opacity="{t["tint"]}"/>', lucide(icon, x0 + 30, M + 30, 20, t["accent"]))
-        n, _ = d.text(f"{i + 1:02d}", x0 + CW - 20, M + 45, 15, "mono", t["muted"], "end")
-        ti, tw = d.text(title, x0 + 20, M + 98, 23, "bold", t["fg"])
-        assert tw < CW - 36, (title, tw)
-        d.add(n, ti)
-        for k, line in enumerate(sub):
-            s_, w = d.text(line, x0 + 20, M + 130 + k * 25, 17, "reg", t["muted"])
-            assert w < CW - 36, (line, w)
-            d.add(s_)
-        if i < len(STEPS) - 1:
-            d.add(lucide("arrow-right", x0 + CW + GAP / 2 - 9, M + CH / 2 - 9, 18, t["muted"], 2))
-    d.save(f"pipeline-{theme}.svg")
-
-
 # ---------------------------------------------------------------- stack ----
 # Names with a bundled brand icon get it; others (research tools) get an accent dot.
 STACK = [("Research · AI", "brain", ["Python", "PyTorch", "OpenCV", "Hugging Face", "ProcTHOR", "DeepLabCut"]),
@@ -272,6 +239,5 @@ if __name__ == "__main__":
         build_button(theme, "portfolio", "Portfolio", "globe", True)
         build_button(theme, "lab", "iNES Lab", "microscope", False)
         build_button(theme, "email", "tyui3024@icloud.com", "mail", False)
-        build_pipeline(theme)
         build_stack(theme)
     print(len(os.listdir(OUT)), "files")
