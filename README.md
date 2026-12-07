@@ -1,15 +1,11 @@
 <p align="center">
-  <img src="assets/banner-light.webp#gh-light-mode-only" width="100%" alt="Hojin Shin · HoGenny · Software Engineering · AI Research" />
-  <img src="assets/banner-dark.webp#gh-dark-mode-only" width="100%" alt="Hojin Shin · HoGenny · Software Engineering · AI Research" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp" /><img src="assets/banner-light.webp" width="100%" alt="Hojin Shin · HoGenny · Software Engineering · AI Research" /></picture>
 </p>
 
 <p align="center">
-  <a href="https://singular-clafoutis-fd1e7b.netlify.app/"><img src="assets/btn-portfolio-light.svg#gh-light-mode-only" height="36" alt="Portfolio" /></a>
-  <a href="https://singular-clafoutis-fd1e7b.netlify.app/"><img src="assets/btn-portfolio-dark.svg#gh-dark-mode-only" height="36" alt="Portfolio" /></a>
-  <a href="https://ines-lab.eland-caiman.ts.net/"><img src="assets/btn-lab-light.svg#gh-light-mode-only" height="36" alt="iNES Lab" /></a>
-  <a href="https://ines-lab.eland-caiman.ts.net/"><img src="assets/btn-lab-dark.svg#gh-dark-mode-only" height="36" alt="iNES Lab" /></a>
-  <a href="mailto:tyui3024@gachon.ac.kr"><img src="assets/btn-email-light.svg#gh-light-mode-only" height="36" alt="tyui3024@gachon.ac.kr" /></a>
-  <a href="mailto:tyui3024@gachon.ac.kr"><img src="assets/btn-email-dark.svg#gh-dark-mode-only" height="36" alt="tyui3024@gachon.ac.kr" /></a>
+  <a href="https://singular-clafoutis-fd1e7b.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg" /><img src="assets/btn-portfolio-light.svg" height="36" alt="Portfolio" /></picture></a>
+  <a href="https://ines-lab.eland-caiman.ts.net/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-lab-dark.svg" /><img src="assets/btn-lab-light.svg" height="36" alt="iNES Lab" /></picture></a>
+  <a href="mailto:tyui3024@gachon.ac.kr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" /><img src="assets/btn-email-light.svg" height="36" alt="tyui3024@gachon.ac.kr" /></picture></a>
 </p>
 
 안녕하세요, 가천대학교 컴퓨터공학과에 다니고 있는 신호진입니다.
@@ -23,8 +19,7 @@
 # Research
 
 <p align="center">
-  <img src="assets/research-light.webp#gh-light-mode-only" width="100%" alt="적은 빛 점으로 길을 걷기 위해, 장면에서 무엇을 남길까. 시뮬레이션 실내 장면, 포스핀으로 본 모습, 각 점이 나타내는 요소(노랑 주요 물체, 분홍 벽·바닥, 초록 다른 물체). 후속 실험: 장면 데이터 → 중요도 학습 → 점 개수 배분 → 표현과 평가" />
-  <img src="assets/research-dark.webp#gh-dark-mode-only" width="100%" alt="적은 빛 점으로 길을 걷기 위해, 장면에서 무엇을 남길까. 시뮬레이션 실내 장면, 포스핀으로 본 모습, 각 점이 나타내는 요소(노랑 주요 물체, 분홍 벽·바닥, 초록 다른 물체). 후속 실험: 장면 데이터 → 중요도 학습 → 점 개수 배분 → 표현과 평가" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/research-dark.webp" /><img src="assets/research-light.webp" width="100%" alt="적은 빛 점으로 길을 걷기 위해, 장면에서 무엇을 남길까. 시뮬레이션 실내 장면, 포스핀으로 본 모습, 각 점이 나타내는 요소(노랑 주요 물체, 분홍 벽·바닥, 초록 다른 물체). 후속 실험: 장면 데이터 → 중요도 학습 → 점 개수 배분 → 표현과 평가" /></picture>
 </p>
 
 인공 망막을 쓰는 사람은 세상을 수백 개 정도의 빛 점(phosphene)으로 봅니다. 점이 이렇게 적으면 장면을 그대로 옮길 수 없어서, 길을 걷는 데 필요한 정보를 골라 남겨야 합니다.
@@ -36,8 +31,7 @@
 ---
 
 <p align="center">
-  <img src="assets/research-sci-light.webp#gh-light-mode-only" width="100%" alt="척수손상 쥐의 보행 회복 자동 채점. 14개 키포인트 자세 추정, Ladder Rung Test 영상, 좌·우 뒷발의 사건 구간을 프레임 단위로 표시하는 전용 라벨링 도구(발 디딤, 걷다가 빠짐, 멈춘 채 빠짐, 사건 없음)" />
-  <img src="assets/research-sci-dark.webp#gh-dark-mode-only" width="100%" alt="척수손상 쥐의 보행 회복 자동 채점. 14개 키포인트 자세 추정, Ladder Rung Test 영상, 좌·우 뒷발의 사건 구간을 프레임 단위로 표시하는 전용 라벨링 도구(발 디딤, 걷다가 빠짐, 멈춘 채 빠짐, 사건 없음)" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/research-sci-dark.webp" /><img src="assets/research-sci-light.webp" width="100%" alt="척수손상 쥐의 보행 회복 자동 채점. 14개 키포인트 자세 추정, Ladder Rung Test 영상, 좌·우 뒷발의 사건 구간을 프레임 단위로 표시하는 전용 라벨링 도구(발 디딤, 걷다가 빠짐, 멈춘 채 빠짐, 사건 없음)" /></picture>
 </p>
 
 척수를 다친 쥐가 얼마나 회복했는지는 사다리 위를 걷게 한 영상(Ladder Rung Test)에서 발이 가로대 사이로 빠지는 횟수로 판단합니다. 지금은 사람이 영상을 프레임 단위로 넘기며 세고 있어서, 연구실 선배가 이 채점을 AI로 자동화하는 연구를 진행하고 있고 저는 학습 데이터 라벨링으로 참여하고 있습니다.
@@ -93,12 +87,11 @@
 <!--
   프로젝트 사진 넣는 법
   1. 사진을 assets/projects/<이름>-light.webp, <이름>-dark.webp 두 장으로 저장 (가로 1600px 안팎, 가로:세로 약 2:1 권장, 사진 안에 프로젝트 이름 포함)
-  2. 프로젝트 맨 위에 <a href="저장소"><img src="assets/projects/<이름>-light.webp#gh-light-mode-only" ... /></a> 와 -dark.webp#gh-dark-mode-only 줄을 나란히
+  2. 프로젝트 맨 위에 <a href="저장소"><picture><source media="(prefers-color-scheme: dark)" srcset="...-dark.webp" /><img src="...-light.webp" ... /></picture></a> 한 줄
   3. 설명·태그·링크를 쓰고, 마지막에 빈 줄 + --- 로 구분
 -->
 
-<a href="https://github.com/Team-DALM"><img src="assets/projects/dalm-light.webp#gh-light-mode-only" width="100%" alt="DALM: 닮은 순간을 찾아주는 사진 엽서 앱. 사진 매칭 → 닮은 이유 설명 → 엽서 교환" /></a>
-<a href="https://github.com/Team-DALM"><img src="assets/projects/dalm-dark.webp#gh-dark-mode-only" width="100%" alt="DALM: 닮은 순간을 찾아주는 사진 엽서 앱. 사진 매칭 → 닮은 이유 설명 → 엽서 교환" /></a>
+<a href="https://github.com/Team-DALM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/dalm-dark.webp" /><img src="assets/projects/dalm-light.webp" width="100%" alt="DALM: 닮은 순간을 찾아주는 사진 엽서 앱. 사진 매칭 → 닮은 이유 설명 → 엽서 교환" /></picture></a>
 
 **서로 다른 사람이 올린 일상 사진에서 닮은 순간을 찾아, 엽서로 주고받게 해 주는 모바일 앱입니다.** 2026년 8월부터 가천대 P 프로젝트로 5명이 함께 만들고 있으며, 저는 AI 파트를 맡고 있습니다.
 
@@ -110,8 +103,7 @@
 
 ---
 
-<a href="https://github.com/HoGenny/javafinal-galaxy-defender"><img src="assets/projects/galaxy-defender-light.webp#gh-light-mode-only" width="100%" alt="Galaxy Defender: Java Swing으로 만든 무한 스테이지 종스크롤 슈팅 게임. 스테이지 전환, 보스전, Top 5 리더보드 화면" /></a>
-<a href="https://github.com/HoGenny/javafinal-galaxy-defender"><img src="assets/projects/galaxy-defender-dark.webp#gh-dark-mode-only" width="100%" alt="Galaxy Defender: Java Swing으로 만든 무한 스테이지 종스크롤 슈팅 게임. 스테이지 전환, 보스전, Top 5 리더보드 화면" /></a>
+<a href="https://github.com/HoGenny/javafinal-galaxy-defender"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/galaxy-defender-dark.webp" /><img src="assets/projects/galaxy-defender-light.webp" width="100%" alt="Galaxy Defender: Java Swing으로 만든 무한 스테이지 종스크롤 슈팅 게임. 스테이지 전환, 보스전, Top 5 리더보드 화면" /></picture></a>
 
 **Java Swing으로 만든 종스크롤 슈팅 게임입니다.** 2025년 12월에 혼자 만든 프로젝트로, 게임 루프와 엔티티 구조부터 보스 패턴, 점수 저장까지 직접 설계했습니다.
 
@@ -125,8 +117,7 @@
 
 ---
 
-<a href="https://github.com/HoGenny/university-cloudnative-final-project"><img src="assets/projects/guestbook-light.webp#gh-light-mode-only" width="100%" alt="Serverless AI 방명록: Amazon Comprehend로 글의 감정을 분석해 부정적인 글은 게시를 보류하는 방명록. 글 작성 → 감정 분석 → 게시 또는 보류" /></a>
-<a href="https://github.com/HoGenny/university-cloudnative-final-project"><img src="assets/projects/guestbook-dark.webp#gh-dark-mode-only" width="100%" alt="Serverless AI 방명록: Amazon Comprehend로 글의 감정을 분석해 부정적인 글은 게시를 보류하는 방명록. 글 작성 → 감정 분석 → 게시 또는 보류" /></a>
+<a href="https://github.com/HoGenny/university-cloudnative-final-project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/guestbook-dark.webp" /><img src="assets/projects/guestbook-light.webp" width="100%" alt="Serverless AI 방명록: Amazon Comprehend로 글의 감정을 분석해 부정적인 글은 게시를 보류하는 방명록. 글 작성 → 감정 분석 → 게시 또는 보류" /></picture></a>
 
 **서버 없이 AWS 관리형 서비스만으로 만든 방명록입니다.** 2025년 11월부터 12월까지 클라우드 네이티브 수업의 개인 프로젝트로, 아키텍처 설계부터 Lambda, API Gateway, DynamoDB, S3 구성까지 직접 했습니다.
 
@@ -138,8 +129,7 @@
 
 ---
 
-<a href="https://github.com/HoGenny/polioo"><img src="assets/projects/polioo-light.webp#gh-light-mode-only" width="100%" alt="Polioo: 입력만으로 만드는 포트폴리오 페이지. 폼 입력 → HTML 생성 → S3 배포 → 공개 링크" /></a>
-<a href="https://github.com/HoGenny/polioo"><img src="assets/projects/polioo-dark.webp#gh-dark-mode-only" width="100%" alt="Polioo: 입력만으로 만드는 포트폴리오 페이지. 폼 입력 → HTML 생성 → S3 배포 → 공개 링크" /></a>
+<a href="https://github.com/HoGenny/polioo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/polioo-dark.webp" /><img src="assets/projects/polioo-light.webp" width="100%" alt="Polioo: 입력만으로 만드는 포트폴리오 페이지. 폼 입력 → HTML 생성 → S3 배포 → 공개 링크" /></picture></a>
 
 **폼에 내용을 입력하면 템플릿에 입혀 포트폴리오 HTML을 만들고, S3에 올려 바로 접속할 수 있는 주소를 주는 서비스입니다.** 2025년 3월부터 6월까지 4인 팀으로 진행했고, 저는 백엔드를 맡아 API와 HTML 생성·배포 로직을 구현했습니다.
 
@@ -151,8 +141,7 @@
 
 ---
 
-<a href="https://github.com/HoGenny/university-nlp-final-project"><img src="assets/projects/korean-qa-light.webp#gh-light-mode-only" width="100%" alt="KLUE 기반 질문응답 시스템: 지문과 질문을 입력하면 정답(세종대왕)을 찾아 주는 Gradio 데모 화면" /></a>
-<a href="https://github.com/HoGenny/university-nlp-final-project"><img src="assets/projects/korean-qa-dark.webp#gh-dark-mode-only" width="100%" alt="KLUE 기반 질문응답 시스템: 지문과 질문을 입력하면 정답(세종대왕)을 찾아 주는 Gradio 데모 화면" /></a>
+<a href="https://github.com/HoGenny/university-nlp-final-project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/korean-qa-dark.webp" /><img src="assets/projects/korean-qa-light.webp" width="100%" alt="KLUE 기반 질문응답 시스템: 지문과 질문을 입력하면 정답(세종대왕)을 찾아 주는 Gradio 데모 화면" /></picture></a>
 
 **지문과 질문을 넣으면 지문 안에서 답의 위치를 찾아 주는 한국어 질문응답 모델입니다.** 2024년 5월부터 6월까지 자연어처리 수업 기말 과제로 진행한 개인 프로젝트로, 데이터 전처리부터 학습, 데모까지 혼자 구현했습니다.
 
@@ -178,21 +167,9 @@ KLUE-MRC 데이터셋으로 `beomi/kcbert-base` 모델을 파인튜닝했습니�
 
 # Stack
 
-<!-- #gh-light-mode-only / #gh-dark-mode-only: OS 설정이 아니라 GitHub 테마에 맞춰 한쪽만 보인다 -->
-<img src="assets/stack-light.png#gh-light-mode-only" width="100%" alt="Stack · Research·AI: Python, PyTorch, OpenCV, Hugging Face, ProcTHOR, DeepLabCut / Web·Cloud: React, TypeScript, Node.js, Express, MongoDB, AWS, Docker / Tools: Jupyter, Gradio, Linux, Git, Java" />
-<img src="assets/stack-dark.png#gh-dark-mode-only" width="100%" alt="Stack · Research·AI: Python, PyTorch, OpenCV, Hugging Face, ProcTHOR, DeepLabCut / Web·Cloud: React, TypeScript, Node.js, Express, MongoDB, AWS, Docker / Tools: Jupyter, Gradio, Linux, Git, Java" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.png" /><img src="assets/stack-light.png" width="100%" alt="Stack · Research·AI: Python, PyTorch, OpenCV, Hugging Face, ProcTHOR, DeepLabCut / Web·Cloud: React, TypeScript, Node.js, Express, MongoDB, AWS, Docker / Tools: Jupyter, Gradio, Linux, Git, Java" /></picture>
 
 <br />
 
 <!-- .github/workflows/snake.yml 이 매일 output 브랜치에 새로 만든다 -->
-<img src="https://raw.githubusercontent.com/HoGenny/HoGenny/output/snake-light.svg#gh-light-mode-only" width="100%" alt="기여 그래프를 지나가는 뱀 애니메이션" />
-<img src="https://raw.githubusercontent.com/HoGenny/HoGenny/output/snake-dark.svg#gh-dark-mode-only" width="100%" alt="기여 그래프를 지나가는 뱀 애니메이션" />
-
-<br />
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HoGenny&label=Profile%20views&color=6366f1&style=flat-square" alt="Profile views" />
-  <a href="https://github.com/HoGenny?tab=followers"><img src="https://img.shields.io/github/followers/HoGenny?style=flat-square&label=Followers&color=6366f1" alt="Followers" /></a>
-  <a href="https://github.com/HoGenny?tab=repositories"><img src="https://img.shields.io/github/stars/HoGenny?style=flat-square&label=Stars&color=6366f1" alt="Stars" /></a>
-  <a href="https://github.com/HoGenny?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FHoGenny&query=%24.public_repos&label=Repos&color=6366f1&style=flat-square" alt="Public repos" /></a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HoGenny/HoGenny/output/snake-dark.svg" /><img src="https://raw.githubusercontent.com/HoGenny/HoGenny/output/snake-light.svg" width="100%" alt="기여 그래프를 지나가는 뱀 애니메이션" /></picture>
