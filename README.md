@@ -14,7 +14,7 @@
 
 인공 망막을 쓰는 사람은 세상을 수백 개 정도의 빛 점(phosphene)으로 봅니다. 이렇게 적은 점으로 길을 걸으려면 장면에서 무엇을 남겨야 하는지를 연구하고 있습니다.
 
-처음에는 가장 중요한 물체 하나만 진하게 보여주면 된다고 생각했습니다. 그런데 물체만 덩그러니 떠 있으면 그게 어디에 있는 무엇인지 알아보기 어려웠고, 그래서 지금은 물체와 주변 윤곽을 정해진 점 개수 안에서 어떻게 나눠 담을지를 보고 있습니다.
+처음에는 가장 중요한 물체 하나만 진하게 보여주면 된다고 생각했습니다. 그런데 물체만 덩그러니 떠 있으면 그게 어디에 있는 무엇인지 알아보기 어려웠고, 그래서 지금은 물체와 주변 윤곽을 정해진 점 개수 안에서 어떻게 나눠 담을지를 보고 있습니다. 이 방향의 첫 결과는 AICCC 2026에서 구두 발표합니다.
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/step-1-dark.svg" /><img src="assets/step-1-light.svg" width="190" alt="01 장면 데이터: ProcTHOR 실내, SANPO 실외 보행" /></picture>
@@ -22,6 +22,28 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/step-3-dark.svg" /><img src="assets/step-3-light.svg" width="190" alt="03 예산 안에서 배분: 제한된 해상도 안에서 남길 정보를 선택" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/step-4-dark.svg" /><img src="assets/step-4-light.svg" width="190" alt="04 표현과 평가: 인공 시각으로 그리고 행동 실험으로 검증" /></picture>
 </p>
+
+### Publications
+
+**Conference**
+
+- **[C1]** **H. Shin**, H. Kim, J. Kim\*, "Priority-Weighted Phosphene Allocation to Key Objects and Structural Regions for Retinal Prostheses," *9th Artificial Intelligence and Cloud Computing Conference (AICCC 2026)*, Tokyo, Japan, Dec. 2026. `Oral` · 2026.12.18 발표 예정
+
+<!--
+  새 학회 논문은 [C1] 위에 [C2], [C3] … 로 추가 (최신이 위)
+- **[C2]** **H. Shin**, 공저자, 교신저자\*, "논문 제목," *학회 정식 명칭 (약칭 연도)*, 도시, 국가, Mon. YYYY. `Oral` 또는 `Poster` · YYYY.MM.DD 발표 예정
+
+  발표가 끝나면: "· YYYY.MM.DD 발표 예정" → "· [Paper](https://doi.org/...) · [Slides](링크)"
+-->
+
+<!--
+  저널 게재가 확정되면 아래 블록의 주석을 풀어 Conference 위에 둔다
+**Journal**
+
+- **[J1]** **H. Shin**, 공저자, 교신저자\*, "논문 제목," *저널명*, vol. X, no. Y, pp. Z–W, YYYY. `SCIE` · [Paper](https://doi.org/...)
+-->
+
+<sub>\* Corresponding author</sub>
 
 ### Projects
 
