@@ -158,7 +158,7 @@ KLUE-MRC 데이터셋으로 `beomi/kcbert-base` 모델을 파인튜닝했습니�
 
 <br />
 
-- **[GradRoad](https://github.com/HoGenny/gradroad)** — 선수과목 그래프로 졸업까지의 수강 로드맵을 짜 주는 웹입니다. 위상정렬과 백트래킹으로 학기별 수강 계획을 만듭니다. (2026 · 4인 팀)
+- **[GradRoad](https://github.com/HoGenny/gradroad)** — 선수과목 그래프로 졸업까지의 수강 로드맵을 짜 주는 웹입니다. 위상정렬과 백트래킹으로 학기별 수강 계획을 만듭니다. (2026 · 알고리즘 수업 기말 프로젝트 · 4인 팀)
 - **[자료구조 코드 모음](https://github.com/HoGenny/data-structures-python)** — 2025년 1학기 자료구조 수업 코드를 주차별로 정리했습니다.
 
 </details>
