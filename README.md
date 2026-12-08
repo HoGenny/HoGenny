@@ -46,38 +46,38 @@
 
 <!-- 행마다 <tbody>를 따로 두면 GitHub의 줄무늬 배경이 생기지 않아 모든 행이 같은 색으로 보인다 -->
 <table>
-<thead>
-<tr><th>Date</th><th align="left">Publication</th><th>Type</th></tr>
-</thead>
 <tbody>
 <tr>
-<td align="center">2026.12</td>
-<td><p><b>Priority-Weighted Phosphene Allocation to Key Objects and Structural Regions for Retinal Prostheses</b></p><p><b>H. Shin</b>, H. Kim, J. Kim*</p><sub><i>AICCC 2026</i> · 9th Artificial Intelligence and Cloud Computing Conference · Tokyo, Japan</sub></td>
-<td align="center">Oral</td>
+<td align="center" width="96"><b>2026.12</b><br /><sub>Oral</sub></td>
+<td><b>Priority-Weighted Phosphene Allocation to Key Objects and Structural Regions for Retinal Prostheses</b><br />
+<b>H. Shin</b>, H. Kim, J. Kim*<br />
+<sub><i>AICCC 2026</i> · 9th Artificial Intelligence and Cloud Computing Conference · Tokyo, Japan</sub></td>
 </tr>
 </tbody>
 <tbody>
 <tr>
-<td align="center">2026.06</td>
-<td><p><b>Automated Rehabilitation Assessment System for Spinal Cord Injured Rats Using DeepLabCut-Based Ladder Test Analysis</b></p><p>G. Jung, <b>H. Shin</b>, M. Youn, M. Jeon, C. Baek, J. Kim</p><sub><i>IEIE 2026</i> · 2026년 대한전자공학회 하계종합학술대회</sub></td>
-<td align="center">Poster</td>
+<td align="center" width="96"><b>2026.06</b><br /><sub>Poster</sub></td>
+<td><b>Automated Rehabilitation Assessment System for Spinal Cord Injured Rats Using DeepLabCut-Based Ladder Test Analysis</b><br />
+G. Jung, <b>H. Shin</b>, M. Youn, M. Jeon, C. Baek, J. Kim<br />
+<sub><i>IEIE 2026</i> · 2026년 대한전자공학회 하계종합학술대회</sub></td>
 </tr>
 </tbody>
 </table>
 
 <!--
-  ─── 새 논문은 <thead> 바로 아래에 이 블록을 복사해 붙인다 (최신이 위) ───
+  ─── 새 논문은 <table> 바로 아래에 이 블록을 복사해 붙인다 (최신이 위) ───
   링크가 생기면 <sub> 줄 끝에 · <a href="https://doi.org/...">Paper</a> 를 붙인다
 
 <tbody>
 <tr>
-<td align="center">YYYY.MM</td>
-<td><p><b>논문 제목</b></p><p><b>H. Shin</b>, 공저자, 교신저자*</p><sub><i>약칭 연도</i> · 학회 정식 명칭 · 도시, 국가</sub></td>
-<td align="center">Oral</td>
+<td align="center" width="96"><b>YYYY.MM</b><br /><sub>Oral</sub></td>
+<td><b>논문 제목</b><br />
+<b>H. Shin</b>, 공저자, 교신저자*<br />
+<sub><i>약칭 연도</i> · 학회 정식 명칭 · 도시, 국가</sub></td>
 </tr>
 </tbody>
 
-  저널이면 <sub> 줄을 <i>저널명</i> · vol. X, no. Y, pp. Z–W 로, Type을 Journal (SCIE) 로
+  저널이면 <sub> 줄을 <i>저널명</i> · vol. X, no. Y, pp. Z–W 로, 왼쪽 칸의 Oral을 Journal (SCIE) 로
 -->
 
 <br />
