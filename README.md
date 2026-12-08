@@ -103,7 +103,7 @@ G. Jung, <b>H. Shin</b>, M. Youn, M. Jeon, C. Baek, J. Kim<br />
 
 ---
 
-<a href="https://github.com/HoGenny/javafinal-galaxy-defender"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/galaxy-defender-dark.webp" /><img src="assets/projects/galaxy-defender-light.webp" width="100%" alt="Galaxy Defender: Java Swing으로 만든 무한 스테이지 종스크롤 슈팅 게임. 스테이지 전환, 보스전, Top 5 리더보드 화면" /></picture></a>
+<a href="https://github.com/HoGenny/galaxy-defender"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/galaxy-defender-dark.webp" /><img src="assets/projects/galaxy-defender-light.webp" width="100%" alt="Galaxy Defender: Java Swing으로 만든 무한 스테이지 종스크롤 슈팅 게임. 스테이지 전환, 보스전, Top 5 리더보드 화면" /></picture></a>
 
 **Java Swing으로 만든 종스크롤 슈팅 게임입니다.** 2025년 12월에 혼자 만든 프로젝트로, 게임 루프와 엔티티 구조부터 보스 패턴, 점수 저장까지 직접 설계했습니다.
 
@@ -113,11 +113,11 @@ G. Jung, <b>H. Shin</b>, M. Youn, M. Jeon, C. Baek, J. Kim<br />
 
 `Java` `Swing` `AWT` `javax.sound`
 
-[저장소 보기 →](https://github.com/HoGenny/javafinal-galaxy-defender)
+[저장소 보기 →](https://github.com/HoGenny/galaxy-defender)
 
 ---
 
-<a href="https://github.com/HoGenny/university-cloudnative-final-project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/guestbook-dark.webp" /><img src="assets/projects/guestbook-light.webp" width="100%" alt="Serverless AI 방명록: Amazon Comprehend로 글의 감정을 분석해 부정적인 글은 게시를 보류하는 방명록. 글 작성 → 감정 분석 → 게시 또는 보류" /></picture></a>
+<a href="https://github.com/HoGenny/serverless-ai-guestbook"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/guestbook-dark.webp" /><img src="assets/projects/guestbook-light.webp" width="100%" alt="Serverless AI 방명록: Amazon Comprehend로 글의 감정을 분석해 부정적인 글은 게시를 보류하는 방명록. 글 작성 → 감정 분석 → 게시 또는 보류" /></picture></a>
 
 **서버 없이 AWS 관리형 서비스만으로 만든 방명록입니다.** 2025년 11월부터 12월까지 클라우드 네이티브 수업의 개인 프로젝트로, 아키텍처 설계부터 Lambda, API Gateway, DynamoDB, S3 구성까지 직접 했습니다.
 
@@ -125,7 +125,7 @@ G. Jung, <b>H. Shin</b>, M. Youn, M. Jeon, C. Baek, J. Kim<br />
 
 `AWS Lambda` `API Gateway` `DynamoDB` `S3` `Comprehend` `Node.js`
 
-[저장소 보기 →](https://github.com/HoGenny/university-cloudnative-final-project)
+[저장소 보기 →](https://github.com/HoGenny/serverless-ai-guestbook)
 
 ---
 
@@ -141,7 +141,7 @@ G. Jung, <b>H. Shin</b>, M. Youn, M. Jeon, C. Baek, J. Kim<br />
 
 ---
 
-<a href="https://github.com/HoGenny/university-nlp-final-project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/korean-qa-dark.webp" /><img src="assets/projects/korean-qa-light.webp" width="100%" alt="KLUE 기반 질문응답 시스템: 지문과 질문을 입력하면 정답(세종대왕)을 찾아 주는 Gradio 데모 화면" /></picture></a>
+<a href="https://github.com/HoGenny/klue-qa-bert"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/korean-qa-dark.webp" /><img src="assets/projects/korean-qa-light.webp" width="100%" alt="KLUE 기반 질문응답 시스템: 지문과 질문을 입력하면 정답(세종대왕)을 찾아 주는 Gradio 데모 화면" /></picture></a>
 
 **지문과 질문을 넣으면 지문 안에서 답의 위치를 찾아 주는 한국어 질문응답 모델입니다.** 2024년 5월부터 6월까지 자연어처리 수업 기말 과제로 진행한 개인 프로젝트로, 데이터 전처리부터 학습, 데모까지 혼자 구현했습니다.
 
@@ -149,7 +149,7 @@ KLUE-MRC 데이터셋으로 `beomi/kcbert-base` 모델을 파인튜닝했습니�
 
 `PyTorch` `Hugging Face` `KLUE-MRC` `Gradio`
 
-[저장소 보기 →](https://github.com/HoGenny/university-nlp-final-project)
+[저장소 보기 →](https://github.com/HoGenny/klue-qa-bert)
 
 ---
 
@@ -158,8 +158,8 @@ KLUE-MRC 데이터셋으로 `beomi/kcbert-base` 모델을 파인튜닝했습니�
 
 <br />
 
-- **[GradRoad](https://github.com/HoGenny/gachon-graderoad)** — 선수과목 그래프로 졸업까지의 수강 로드맵을 짜 주는 웹입니다. 위상정렬과 백트래킹으로 학기별 수강 계획을 만듭니다. (2026 · 4인 팀)
-- **[자료구조 코드 모음](https://github.com/HoGenny/university-data-structures)** — 2025년 1학기 자료구조 수업 코드를 주차별로 정리했습니다.
+- **[GradRoad](https://github.com/HoGenny/gradroad)** — 선수과목 그래프로 졸업까지의 수강 로드맵을 짜 주는 웹입니다. 위상정렬과 백트래킹으로 학기별 수강 계획을 만듭니다. (2026 · 4인 팀)
+- **[자료구조 코드 모음](https://github.com/HoGenny/data-structures-python)** — 2025년 1학기 자료구조 수업 코드를 주차별로 정리했습니다.
 
 </details>
 
