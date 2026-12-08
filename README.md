@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp" /><img src="assets/banner-light.webp" width="100%" alt="Hojin Shin · HoGenny · Software Engineering · AI Research" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.gif" /><img src="assets/banner-light.gif" width="100%" alt="Hojin Shin · HoGenny · Software Engineering · AI Research" /></picture>
 </p>
 
 <p align="center">
