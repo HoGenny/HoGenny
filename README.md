@@ -117,18 +117,6 @@ G. Jung, <b>H. Shin</b>, M. Youn, M. Jeon, C. Baek, J. Kim<br />
 
 ---
 
-<a href="https://github.com/HoGenny/serverless-ai-guestbook"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/guestbook-dark.webp" /><img src="assets/projects/guestbook-light.webp" width="100%" alt="Serverless AI 방명록: Amazon Comprehend로 글의 감정을 분석해 부정적인 글은 게시를 보류하는 방명록. 글 작성 → 감정 분석 → 게시 또는 보류" /></picture></a>
-
-**서버 없이 AWS 관리형 서비스만으로 만든 방명록입니다.** 2025년 11월부터 12월까지 클라우드 네이티브 수업의 개인 프로젝트로, 아키텍처 설계부터 Lambda, API Gateway, DynamoDB, S3 구성까지 직접 했습니다.
-
-글이 올라오면 Amazon Comprehend로 감정을 분석해, 부정적인 글은 바로 게시하지 않고 보류해 둡니다. 글 작성, 조회, 좋아요는 각각 별도의 Lambda 함수로 나눴고, 여러 사람이 동시에 좋아요를 눌러도 수가 틀어지지 않도록 DynamoDB `UpdateCommand`로 원자적으로 올리게 했습니다. 정적 페이지는 S3에서 서비스하고, 배포하면서 부딪힌 IAM 권한과 CORS 문제도 직접 해결했습니다.
-
-`AWS Lambda` `API Gateway` `DynamoDB` `S3` `Comprehend` `Node.js`
-
-[저장소 보기 →](https://github.com/HoGenny/serverless-ai-guestbook)
-
----
-
 <a href="https://github.com/HoGenny/polioo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/polioo-dark.webp" /><img src="assets/projects/polioo-light.webp" width="100%" alt="Polioo v2: 입력만으로 만드는 포트폴리오 페이지. 편집기와 실시간 미리보기, 미니멀·볼드·에디토리얼 템플릿, 모바일 공개 페이지. 내용 입력 → 디자인 선택 → 발행" /></picture></a>
 
 **칸을 채우는 동안 옆에서 포트폴리오 페이지가 완성되고, 발행하면 주소 하나로 공유할 수 있는 서비스입니다.** 2025년 3월부터 6월까지 4인 팀으로 v1을 만들 때 백엔드를 맡았고, 2026년에 혼자 Next.js로 다시 만들었습니다.
@@ -143,25 +131,15 @@ v1은 입력을 템플릿에 채워 HTML을 만들고 S3에 올리는 구조라,
 
 ---
 
-<a href="https://github.com/HoGenny/klue-qa-bert"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/korean-qa-dark.webp" /><img src="assets/projects/korean-qa-light.webp" width="100%" alt="KLUE 기반 질문응답 시스템: 지문과 질문을 입력하면 정답(세종대왕)을 찾아 주는 Gradio 데모 화면" /></picture></a>
-
-**지문과 질문을 넣으면 지문 안에서 답의 위치를 찾아 주는 한국어 질문응답 모델입니다.** 2024년 5월부터 6월까지 자연어처리 수업 기말 과제로 진행한 개인 프로젝트로, 데이터 전처리부터 학습, 데모까지 혼자 구현했습니다.
-
-KLUE-MRC 데이터셋으로 `beomi/kcbert-base` 모델을 파인튜닝했습니다. 모델이 한 번에 읽을 수 있는 길이보다 긴 지문은 sliding window(`doc_stride=128`)로 겹치게 나눠 처리했고, 데이터에 글자 위치로 적힌 정답을 모델이 다루는 토큰 위치로 옮기는 로직을 구현했습니다. 학습 중 검증 손실이 다시 오르는 과적합을 분석해 개선 방향을 정리했고, 완성한 모델은 Gradio로 지문과 질문을 넣어 바로 써 볼 수 있는 데모로 만들었습니다.
-
-`PyTorch` `Hugging Face` `KLUE-MRC` `Gradio`
-
-[저장소 보기 →](https://github.com/HoGenny/klue-qa-bert)
-
----
-
 <details>
 <summary><strong>그 외 프로젝트</strong></summary>
 
 <br />
 
 - **[GradRoad](https://github.com/HoGenny/gradroad)** — 선수과목 그래프로 졸업까지의 수강 로드맵을 짜 주는 웹입니다. 위상정렬과 백트래킹으로 학기별 수강 계획을 만듭니다. (2026 · 알고리즘 수업 기말 프로젝트 · 4인 팀)
+- **[Serverless AI 방명록](https://github.com/HoGenny/serverless-ai-guestbook)** — Lambda, API Gateway, DynamoDB, S3만으로 만든 서버 없는 방명록입니다. Amazon Comprehend로 글의 감정을 분석해 부정적인 글은 게시를 보류합니다. (2025 · 클라우드 네이티브 수업 개인 프로젝트)
 - **[자료구조 코드 모음](https://github.com/HoGenny/data-structures-python)** — 2025년 1학기 자료구조 수업 코드를 주차별로 정리했습니다.
+- **[KLUE 기반 질문응답 시스템](https://github.com/HoGenny/klue-qa-bert)** — KLUE-MRC로 `kcbert-base`를 파인튜닝해 지문에서 답의 위치를 찾는 모델과 Gradio 데모입니다. (2024 · 자연어처리 수업 개인 프로젝트)
 
 </details>
 
