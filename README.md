@@ -129,15 +129,17 @@ G. Jung, <b>H. Shin</b>, M. Youn, M. Jeon, C. Baek, J. Kim<br />
 
 ---
 
-<a href="https://github.com/HoGenny/polioo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/polioo-dark.webp" /><img src="assets/projects/polioo-light.webp" width="100%" alt="Polioo: 입력만으로 만드는 포트폴리오 페이지. 폼 입력 → HTML 생성 → S3 배포 → 공개 링크" /></picture></a>
+<a href="https://github.com/HoGenny/polioo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/polioo-dark.webp" /><img src="assets/projects/polioo-light.webp" width="100%" alt="Polioo v2: 입력만으로 만드는 포트폴리오 페이지. 편집기와 실시간 미리보기, 미니멀·볼드·에디토리얼 템플릿, 모바일 공개 페이지. 내용 입력 → 디자인 선택 → 발행" /></picture></a>
 
-**폼에 내용을 입력하면 템플릿에 입혀 포트폴리오 HTML을 만들고, S3에 올려 바로 접속할 수 있는 주소를 주는 서비스입니다.** 2025년 3월부터 6월까지 4인 팀으로 진행했고, 저는 백엔드를 맡아 API와 HTML 생성·배포 로직을 구현했습니다.
+**칸을 채우는 동안 옆에서 포트폴리오 페이지가 완성되고, 발행하면 주소 하나로 공유할 수 있는 서비스입니다.** 2025년 3월부터 6월까지 4인 팀으로 v1을 만들 때 백엔드를 맡았고, 2026년에 혼자 Next.js로 다시 만들었습니다.
 
-템플릿 엔진을 쓰지 않고, 사용자가 입력한 내용을 템플릿의 자리 표시자에 채워 넣는 치환 로직을 직접 만들었습니다. 만든 HTML을 S3 정적 호스팅에 올리는 과정에서 Content-Type이 맞지 않거나 한글이 깨지는 문제가 있었는데, 이를 해결해 생성된 페이지가 바로 제대로 열리도록 했습니다. 포트폴리오 목록에 보여 줄 썸네일은 cheerio로 생성된 HTML에서 자동으로 뽑아 오도록 했습니다.
+v1은 입력을 템플릿에 채워 HTML을 만들고 S3에 올리는 구조라, 내용을 고칠 때마다 페이지를 다시 만들어 올려야 했고 결과도 만든 뒤에야 볼 수 있었습니다. v2에서는 포트폴리오를 HTML 파일이 아니라 데이터로 저장하고, 같은 템플릿 컴포넌트로 편집기 미리보기와 공개 페이지를 함께 그리도록 바꿨습니다. 그래서 입력하는 즉시 결과가 보이고, 저장하면 공개 페이지에도 바로 반영됩니다. 템플릿은 컨테이너 쿼리로 만들어 미리보기에서 데스크톱과 모바일 폭을 바꿔 봐도 실제 페이지와 똑같이 반응합니다.
 
-`Node.js` `Express` `MongoDB` `AWS S3` `cheerio`
+로그인 없이도 바로 작성할 수 있도록 초안은 브라우저에 자동 저장하고, 가입하면 그 내용이 그대로 이어지게 했습니다. 입력 검증은 클라이언트와 서버가 같은 zod 스키마를 쓰고, 비밀번호는 bcrypt로 해시해 JWT 세션 쿠키로 로그인 상태를 유지합니다. 서비스 로직은 메모리 저장소와 실제 MongoDB 양쪽에서 같은 테스트로 검증했습니다.
 
-[서비스 사용해 보기 →](https://meek-medovik-7b99eb.netlify.app/) · [저장소](https://github.com/HoGenny/polioo)
+`Next.js` `React` `TypeScript` `Tailwind CSS` `MongoDB` `zod` `Vitest`
+
+[저장소 보기 →](https://github.com/HoGenny/polioo) · [v1 코드](https://github.com/HoGenny/polioo/tree/v1.0.0)
 
 ---
 
