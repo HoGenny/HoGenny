@@ -117,7 +117,7 @@ v1은 입력을 템플릿에 채워 HTML을 만들고 S3에 올리는 구조라,
 
 ---
 
-<a href="https://github.com/HoGenny/phosphene-cam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/phosphene-cam-dark.webp" /><img src="assets/projects/phosphene-cam-light.webp" width="100%" alt="Phosphene Cam: 인공 망막 사용자의 시야를 브라우저에서 실시간으로. 원본 장면 → 전극 1,000개 → 전극 60개(Argus II)로 본 모습" /></picture></a>
+<a href="https://github.com/HoGenny/phosphene-cam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/phosphene-cam-dark.webp" /><img src="assets/projects/phosphene-cam-light.webp" width="100%" alt="Phosphene Cam: 인공 망막 사용자의 시야를 브라우저에서 실시간으로. 시뮬레이터 화면과 원본 장면, 전극 1,000개, 378개(PRIMA 유사), 60개(Argus II 유사)로 본 모습" /></picture></a>
 
 **웹캠에 비친 세상을 인공 망막 사용자가 보는 빛 점(포스핀)으로 바꿔, 브라우저에서 실시간으로 보여 주는 시뮬레이터입니다.** 2026년 12월에 연구를 말보다 직접 보여 주고 싶어 혼자 만든 프로젝트입니다.
 
@@ -131,7 +131,7 @@ v1은 입력을 템플릿에 채워 HTML을 만들고 S3에 올리는 구조라,
 
 ---
 
-<a href="https://github.com/HoGenny/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/portfolio-dark.webp" /><img src="assets/projects/portfolio-light.webp" width="100%" alt="Portfolio: 연구와 프로젝트를 한곳에 모은 개인 사이트. 첫 화면, 연구 소개 포스핀 패널, 모바일 화면" /></picture></a>
+<a href="https://github.com/HoGenny/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/portfolio-dark.webp" /><img src="assets/projects/portfolio-light.webp" width="100%" alt="Portfolio: 연구와 프로젝트를 한곳에 모은 개인 사이트. 데스크톱 홈, 연구 데모, 프로젝트 목록, 모바일 홈 화면" /></picture></a>
 
 **연구, 논문, 프로젝트, 이력을 한곳에 모은 개인 포트폴리오 사이트입니다.** 2025년 12월에 처음 만들었고, 연구실 생활을 시작하면서 연구가 가장 먼저 보이도록 2026년 12월에 디자인을 새로 짰습니다.
 
