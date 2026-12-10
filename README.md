@@ -131,6 +131,20 @@ v1은 입력을 템플릿에 채워 HTML을 만들고 S3에 올리는 구조라,
 
 ---
 
+<a href="https://github.com/HoGenny/ines-lab-web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ines-lab-web-dark.webp" /><img src="assets/projects/ines-lab-web-light.webp" width="100%" alt="iNES Lab Web: Django로 다시 설계한 가천대 iNES 연구실 사이트. 데스크톱 홈, 모바일 논문 목록, 연구 과제, 연구실 소식 화면" /></picture></a>
+
+**연구실 구성원 누구나 관리자 페이지에서 구성원, 연구 과제, 논문, 소식을 고칠 수 있는 iNES 연구실 홈페이지입니다.** 2026년에 지금 운영 중인 사이트의 화면을 직접 개편해 운영해 왔고, 2026년 12월에 백엔드를 Django로 처음부터 다시 설계했습니다.
+
+예전 사이트는 공지, 수상, 갤러리가 각각 다른 모델이었고, 논문에 이름이 다르게 적힌 저자는 코드에 직접 별칭을 적어야 구성원과 이어졌습니다. 새 사이트에서는 소식을 하나의 구조로 합치고, 구성원마다 관리자 페이지에서 논문 저자 표기를 적어 두면 논문과 자동으로 이어지게 했습니다. 과제가 진행 중인지는 종료일로 판단하고, 여러 템플릿에 흩어져 있던 연구실 연락처도 한곳에서 관리합니다.
+
+방문자가 보는 화면과 주소는 그대로 두었습니다. 예전 팀별 주소는 301 리다이렉트로 이어 주고, 예전 DB의 구성원, 과제, 논문, 공지와 사진을 글 번호까지 그대로 옮기는 가져오기 명령을 만들어 실제 사이트 교체를 준비하고 있습니다. 배포는 Docker와 nginx로 구성했고, 작은 화면에서는 메뉴가 한 줄 탭으로 바뀌도록 다듬었습니다.
+
+`Django` `Python` `SQLite` `Docker` `nginx` `Bootstrap`
+
+[저장소 보기 →](https://github.com/HoGenny/ines-lab-web) · [연구실 사이트](https://ines-lab.eland-caiman.ts.net/)
+
+---
+
 <a href="https://github.com/HoGenny/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/portfolio-dark.webp" /><img src="assets/projects/portfolio-light.webp" width="100%" alt="Portfolio: 연구와 프로젝트를 한곳에 모은 개인 사이트. 데스크톱 홈, 연구 데모, 프로젝트 목록, 모바일 홈 화면" /></picture></a>
 
 **연구, 논문, 프로젝트, 이력을 한곳에 모은 개인 포트폴리오 사이트입니다.** 2025년 12월에 처음 만들었고, 연구실 생활을 시작하면서 연구가 가장 먼저 보이도록 2026년 12월에 디자인을 새로 짰습니다.
