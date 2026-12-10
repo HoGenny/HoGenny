@@ -103,20 +103,6 @@ G. Jung, <b>H. Shin</b>, M. Youn, M. Jeon, C. Baek, J. Kim<br />
 
 ---
 
-<a href="https://github.com/HoGenny/galaxy-defender"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/galaxy-defender-dark.webp" /><img src="assets/projects/galaxy-defender-light.webp" width="100%" alt="Galaxy Defender: Java Swing으로 만든 무한 스테이지 종스크롤 슈팅 게임. 스테이지 전환, 보스전, Top 5 리더보드 화면" /></picture></a>
-
-**Java Swing으로 만든 종스크롤 슈팅 게임입니다.** 2025년 12월에 혼자 만든 프로젝트로, 게임 루프와 엔티티 구조부터 보스 패턴, 점수 저장까지 직접 설계했습니다.
-
-일정 점수를 넘으면 보스가 나오고, 보스를 잡으면 다음 스테이지로 넘어가는 구조라 스테이지가 끝없이 이어집니다. 게임은 별도 스레드에서 약 60FPS로 입력, 갱신, 렌더링을 반복하는 게임 루프로 돌아가고, 스테이지가 오를수록 적이 더 자주 나오고 난이도도 올라갑니다. 보스의 탄막은 시간이 지남에 따라 부채꼴, 조준, 원형 패턴으로 바뀌어 같은 보스전이라도 단계마다 다르게 피해야 합니다.
-
-점수는 이니셜과 함께 파일에 저장되어 게임을 다시 켜도 Top 5 리더보드가 유지됩니다. 또 이미지나 사운드 파일이 없거나 불러오지 못하는 상황에서도 게임이 멈추지 않도록 예외 처리와 대체 렌더링을 넣었습니다.
-
-`Java` `Swing` `AWT` `javax.sound`
-
-[저장소 보기 →](https://github.com/HoGenny/galaxy-defender)
-
----
-
 <a href="https://github.com/HoGenny/polioo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/polioo-dark.webp" /><img src="assets/projects/polioo-light.webp" width="100%" alt="Polioo v2: 입력만으로 만드는 포트폴리오 페이지. 편집기와 실시간 미리보기, 미니멀·볼드·에디토리얼 템플릿, 모바일 공개 페이지. 내용 입력 → 디자인 선택 → 발행" /></picture></a>
 
 **칸을 채우는 동안 옆에서 포트폴리오 페이지가 완성되고, 발행하면 주소 하나로 공유할 수 있는 서비스입니다.** 2025년 3월부터 6월까지 4인 팀으로 v1을 만들 때 백엔드를 맡았고, 2026년에 혼자 Next.js로 다시 만들었습니다.
@@ -128,6 +114,34 @@ v1은 입력을 템플릿에 채워 HTML을 만들고 S3에 올리는 구조라,
 `Next.js` `React` `TypeScript` `Tailwind CSS` `MongoDB` `zod` `Vitest`
 
 [저장소 보기 →](https://github.com/HoGenny/polioo) · [v1 코드](https://github.com/HoGenny/polioo/tree/v1.0.0)
+
+---
+
+<a href="https://github.com/HoGenny/phosphene-cam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/phosphene-cam-dark.webp" /><img src="assets/projects/phosphene-cam-light.webp" width="100%" alt="Phosphene Cam: 인공 망막 사용자의 시야를 브라우저에서 실시간으로. 원본 장면 → 전극 1,000개 → 전극 60개(Argus II)로 본 모습" /></picture></a>
+
+**웹캠에 비친 세상을 인공 망막 사용자가 보는 빛 점(포스핀)으로 바꿔, 브라우저에서 실시간으로 보여 주는 시뮬레이터입니다.** 2026년 12월에 연구를 말보다 직접 보여 주고 싶어 혼자 만든 프로젝트입니다.
+
+지금의 인공 망막은 전극이 수십에서 수백 개뿐이라, 세상 전체를 그만큼의 점에 담아야 합니다. 전극 수를 16개에서 4,096개까지 바꾸거나 Argus II(60개)와 PRIMA(378개)를 흉내 낸 배열로 바로 바꿔 보며, 점이 줄어들 때 무엇부터 사라지는지 볼 수 있습니다. 각 전극이 밝기를 전할지 윤곽을 전할지 고를 수 있고, 고장 난 전극, 점 크기 불균일, 위치 오차처럼 실제 이식 장치에서 생기는 결함도 켜 볼 수 있습니다.
+
+매 프레임 영상을 작게 줄여 분석하고, 누적 합 테이블로 전극마다 자기 영역의 평균을 한 번에 구해 전극이 4,096개여도 끊기지 않게 했습니다. 모든 처리는 브라우저 안에서 끝나 영상이 밖으로 나가지 않고, 설정은 주소에 저장되어 같은 화면을 링크로 공유할 수 있습니다.
+
+`TypeScript` `Canvas 2D` `Vite` `GitHub Pages`
+
+[데모 보기 →](https://hogenny.github.io/phosphene-cam/) · [저장소](https://github.com/HoGenny/phosphene-cam)
+
+---
+
+<a href="https://github.com/HoGenny/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/portfolio-dark.webp" /><img src="assets/projects/portfolio-light.webp" width="100%" alt="Portfolio: 연구와 프로젝트를 한곳에 모은 개인 사이트. 첫 화면, 연구 소개 포스핀 패널, 모바일 화면" /></picture></a>
+
+**연구, 논문, 프로젝트, 이력을 한곳에 모은 개인 포트폴리오 사이트입니다.** 2025년 12월에 처음 만들었고, 연구실 생활을 시작하면서 연구가 가장 먼저 보이도록 2026년 12월에 디자인을 새로 짰습니다.
+
+연구 섹션에는 전극 수 슬라이더를 움직이면 보행 장면이 포스핀으로 바뀌는 패널을 넣어, 적은 점으로 무엇을 남겨야 하는지 직접 만져 볼 수 있게 했습니다. 대표 프로젝트는 배너 카드로, 나머지는 한 줄 목록으로 보여 주고, 누르면 페이지를 옮기지 않고 옆에서 상세 시트가 열립니다.
+
+프로젝트 상세는 `case-study.mdx`, 목록 정보는 `meta.ts`로 나누고, 프로필과 논문, 이력은 `profile.ts` 하나에서 관리해 내용만 고치면 사이트 전체에 반영되게 했습니다. 운영체제의 '동작 줄이기' 설정을 켜면 애니메이션도 꺼집니다.
+
+`React` `TypeScript` `Vite` `Tailwind CSS` `MDX` `Motion`
+
+[사이트 보기 →](https://singular-clafoutis-fd1e7b.netlify.app/) · [저장소](https://github.com/HoGenny/portfolio)
 
 ---
 
@@ -157,6 +171,20 @@ KLUE-MRC 데이터셋으로 `beomi/kcbert-base` 모델을 파인튜닝했습니�
 `PyTorch` `Hugging Face` `KLUE-MRC` `Gradio`
 
 [저장소 보기 →](https://github.com/HoGenny/klue-qa-bert)
+
+---
+
+<a href="https://github.com/HoGenny/galaxy-defender"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/galaxy-defender-dark.webp" /><img src="assets/projects/galaxy-defender-light.webp" width="100%" alt="Galaxy Defender: Java Swing으로 만든 무한 스테이지 종스크롤 슈팅 게임. 스테이지 전환, 보스전, Top 5 리더보드 화면" /></picture></a>
+
+**Java Swing으로 만든 종스크롤 슈팅 게임입니다.** 2025년 12월에 혼자 만든 프로젝트로, 게임 루프와 엔티티 구조부터 보스 패턴, 점수 저장까지 직접 설계했습니다.
+
+일정 점수를 넘으면 보스가 나오고, 보스를 잡으면 다음 스테이지로 넘어가는 구조라 스테이지가 끝없이 이어집니다. 게임은 별도 스레드에서 약 60FPS로 입력, 갱신, 렌더링을 반복하는 게임 루프로 돌아가고, 스테이지가 오를수록 적이 더 자주 나오고 난이도도 올라갑니다. 보스의 탄막은 시간이 지남에 따라 부채꼴, 조준, 원형 패턴으로 바뀌어 같은 보스전이라도 단계마다 다르게 피해야 합니다.
+
+점수는 이니셜과 함께 파일에 저장되어 게임을 다시 켜도 Top 5 리더보드가 유지됩니다. 또 이미지나 사운드 파일이 없거나 불러오지 못하는 상황에서도 게임이 멈추지 않도록 예외 처리와 대체 렌더링을 넣었습니다.
+
+`Java` `Swing` `AWT` `javax.sound`
+
+[저장소 보기 →](https://github.com/HoGenny/galaxy-defender)
 
 ---
 
