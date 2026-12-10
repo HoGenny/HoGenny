@@ -93,13 +93,13 @@ G. Jung, <b>H. Shin</b>, M. Youn, M. Jeon, C. Baek, J. Kim<br />
 
 <a href="https://github.com/Team-DALM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/dalm-dark.webp" /><img src="assets/projects/dalm-light.webp" width="100%" alt="DALM: 닮은 순간을 찾아주는 사진 엽서 앱. 사진 매칭 → 닮은 이유 설명 → 엽서 교환" /></picture></a>
 
-**서로 다른 사람이 올린 일상 사진에서 닮은 순간을 찾아, 엽서로 주고받게 해 주는 모바일 앱입니다.** 2026년 8월부터 가천대 P 프로젝트로 5명이 함께 만들고 있으며, 저는 AI 파트를 맡고 있습니다.
+**서로 다른 사람이 올린 일상 사진에서 닮은 순간을 찾아, 엽서로 주고받게 해 주는 모바일 앱입니다.** 2026년 8월부터 가천대 P 프로젝트로 5명이 함께 만들어 App Store에 출시했고, 저는 AI 파트를 맡고 있습니다.
 
 팀과 함께 전체 시스템 아키텍처를 설계했고, 그중 두 사진이 얼마나 닮았는지 판단하는 이미지 유사도 매칭 파이프라인을 설계했습니다. 매칭 결과를 점수 하나로만 보여 주면 왜 닮았는지 알 수 없기 때문에, 두 사진의 어떤 부분이 닮았는지를 문장으로 설명해 주도록 했습니다. 여러 사람이 사진을 올리는 서비스인 만큼 부적절한 사진을 걸러 내는 필터링과, 서비스가 쌓인 데이터로 모델을 다시 학습시키는 방안도 함께 설계했습니다.
 
 `Flutter` `FastAPI` `AI 사진 매칭`
 
-[팀 저장소 보기 →](https://github.com/Team-DALM)
+[App Store에서 보기 →](https://apps.apple.com/kr/app/%EB%8B%AE-dalm/id6845113881) · [팀 저장소](https://github.com/Team-DALM)
 
 ---
 
