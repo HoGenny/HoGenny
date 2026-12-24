@@ -201,16 +201,8 @@ KLUE-MRC 데이터셋으로 `beomi/kcbert-base` 모델을 파인튜닝했습니�
 
 # Awards
 
-<table>
-<tbody>
-<tr>
-<td align="center" width="96"><b>2026.12</b><br /><sub>1등</sub></td>
-<td width="2000"><b>가천대학교 P 프로젝트 최우수상</b><br />
-DALM · 닮은 순간을 찾아주는 사진 엽서 앱<br />
-<sub>팀 굿샷 (5인) · 팀장, AI 파트</sub></td>
-</tr>
-</tbody>
-</table>
+**가천대학교 P 프로젝트 최우수상 (1등)** · 2026.12<br />
+DALM · 닮은 순간을 찾아주는 사진 엽서 앱 · 팀장, AI 파트
 
 <br />
 
