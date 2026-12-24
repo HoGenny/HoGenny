@@ -91,7 +91,7 @@ G. Jung, <b>H. Shin</b>, M. Youn, M. Jeon, C. Baek, J. Kim<br />
   3. 설명·태그·링크를 쓰고, 마지막에 빈 줄 + --- 로 구분
 -->
 
-<a href="https://github.com/Team-DALM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/dalm-dark.webp" /><img src="assets/projects/dalm-light.webp" width="100%" alt="DALM: 닮은 순간을 찾아주는 사진 엽서 앱. 사진 매칭 → 닮은 이유 설명 → 엽서 교환" /></picture></a>
+<a href="https://github.com/Team-DALM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/dalm-dark.webp" /><img src="assets/projects/dalm-light.webp" width="100%" alt="DALM: 닮은 순간을 찾아주는 사진 엽서 앱. 사진 한 장 → 닮은 순간 → 엽서 교환" /></picture></a>
 
 **서로 다른 사람이 올린 일상 사진에서 닮은 순간을 찾아, 엽서로 주고받게 해 주는 모바일 앱입니다.** 2026년 8월부터 가천대 P 프로젝트로 5명이 함께 만들어 App Store에 출시했고, 저는 AI 파트를 맡고 있습니다.
 
