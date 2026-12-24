@@ -72,21 +72,6 @@ G. Jung, <b>H. Shin</b>, M. Youn, M. Jeon, C. Baek, J. Kim<br />
 
 <br />
 
-# Awards
-
-<table>
-<tbody>
-<tr>
-<td align="center" width="96"><b>2026.12</b><br /><sub>1등</sub></td>
-<td width="2000"><b>가천대학교 P 프로젝트 최우수상</b><br />
-DALM · 닮은 순간을 찾아주는 사진 엽서 앱<br />
-<sub>팀 굿샷 (5인) · 팀장, AI 파트</sub></td>
-</tr>
-</tbody>
-</table>
-
-<br />
-
 # Projects
 
 <!--
@@ -211,6 +196,21 @@ KLUE-MRC 데이터셋으로 `beomi/kcbert-base` 모델을 파인튜닝했습니�
 - **[자료구조 코드 모음](https://github.com/HoGenny/data-structures-python)** — 2025년 1학기 자료구조 수업 코드를 주차별로 정리했습니다.
 
 </details>
+
+<br />
+
+# Awards
+
+<table>
+<tbody>
+<tr>
+<td align="center" width="96"><b>2026.12</b><br /><sub>1등</sub></td>
+<td width="2000"><b>가천대학교 P 프로젝트 최우수상</b><br />
+DALM · 닮은 순간을 찾아주는 사진 엽서 앱<br />
+<sub>팀 굿샷 (5인) · 팀장, AI 파트</sub></td>
+</tr>
+</tbody>
+</table>
 
 <br />
 
