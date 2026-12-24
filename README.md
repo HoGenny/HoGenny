@@ -103,20 +103,6 @@ G. Jung, <b>H. Shin</b>, M. Youn, M. Jeon, C. Baek, J. Kim<br />
 
 ---
 
-<a href="https://github.com/HoGenny/polioo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/polioo-dark.webp" /><img src="assets/projects/polioo-light.webp" width="100%" alt="Polioo v2: 입력만으로 만드는 포트폴리오 페이지. 편집기와 실시간 미리보기, 미니멀·볼드·에디토리얼 템플릿, 모바일 공개 페이지. 내용 입력 → 디자인 선택 → 발행" /></picture></a>
-
-**칸을 채우는 동안 옆에서 포트폴리오 페이지가 완성되고, 발행하면 주소 하나로 공유할 수 있는 서비스입니다.** 2025년 3월부터 6월까지 4인 팀으로 v1을 만들 때 백엔드를 맡았고, 2026년에 혼자 Next.js로 다시 만들었습니다.
-
-v1은 입력을 템플릿에 채워 HTML을 만들고 S3에 올리는 구조라, 내용을 고칠 때마다 페이지를 다시 만들어 올려야 했고 결과도 만든 뒤에야 볼 수 있었습니다. v2에서는 포트폴리오를 HTML 파일이 아니라 데이터로 저장하고, 같은 템플릿 컴포넌트로 편집기 미리보기와 공개 페이지를 함께 그리도록 바꿨습니다. 그래서 입력하는 즉시 결과가 보이고, 저장하면 공개 페이지에도 바로 반영됩니다. 템플릿은 컨테이너 쿼리로 만들어 미리보기에서 데스크톱과 모바일 폭을 바꿔 봐도 실제 페이지와 똑같이 반응합니다.
-
-로그인 없이도 바로 작성할 수 있도록 초안은 브라우저에 자동 저장하고, 가입하면 그 내용이 그대로 이어지게 했습니다. 입력 검증은 클라이언트와 서버가 같은 zod 스키마를 쓰고, 비밀번호는 bcrypt로 해시해 JWT 세션 쿠키로 로그인 상태를 유지합니다. 서비스 로직은 메모리 저장소와 실제 MongoDB 양쪽에서 같은 테스트로 검증했습니다.
-
-`Next.js` `React` `TypeScript` `Tailwind CSS` `MongoDB` `zod` `Vitest`
-
-[저장소 보기 →](https://github.com/HoGenny/polioo) · [v1 코드](https://github.com/HoGenny/polioo/tree/v1.0.0)
-
----
-
 <a href="https://github.com/HoGenny/phosphene-cam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/phosphene-cam-dark.webp" /><img src="assets/projects/phosphene-cam-light.webp" width="100%" alt="Phosphene Cam: 인공 망막 사용자의 시야를 브라우저에서 실시간으로. 시뮬레이터 화면과 원본 장면, 전극 1,000개, 378개(PRIMA 유사), 60개(Argus II 유사)로 본 모습" /></picture></a>
 
 **웹캠에 비친 세상을 인공 망막 사용자가 보는 빛 점(포스핀)으로 바꿔, 브라우저에서 실시간으로 보여 주는 시뮬레이터입니다.** 2026년 12월에 연구를 말보다 직접 보여 주고 싶어 혼자 만든 프로젝트입니다.
@@ -145,6 +131,25 @@ v1은 입력을 템플릿에 채워 HTML을 만들고 S3에 올리는 구조라,
 
 ---
 
+<details>
+<summary><strong>그 외 프로젝트</strong></summary>
+
+<br />
+
+<a href="https://github.com/HoGenny/polioo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/polioo-dark.webp" /><img src="assets/projects/polioo-light.webp" width="100%" alt="Polioo v2: 입력만으로 만드는 포트폴리오 페이지. 편집기와 실시간 미리보기, 미니멀·볼드·에디토리얼 템플릿, 모바일 공개 페이지. 내용 입력 → 디자인 선택 → 발행" /></picture></a>
+
+**칸을 채우는 동안 옆에서 포트폴리오 페이지가 완성되고, 발행하면 주소 하나로 공유할 수 있는 서비스입니다.** 2025년 3월부터 6월까지 4인 팀으로 v1을 만들 때 백엔드를 맡았고, 2026년에 혼자 Next.js로 다시 만들었습니다.
+
+v1은 입력을 템플릿에 채워 HTML을 만들고 S3에 올리는 구조라, 내용을 고칠 때마다 페이지를 다시 만들어 올려야 했고 결과도 만든 뒤에야 볼 수 있었습니다. v2에서는 포트폴리오를 HTML 파일이 아니라 데이터로 저장하고, 같은 템플릿 컴포넌트로 편집기 미리보기와 공개 페이지를 함께 그리도록 바꿨습니다. 그래서 입력하는 즉시 결과가 보이고, 저장하면 공개 페이지에도 바로 반영됩니다. 템플릿은 컨테이너 쿼리로 만들어 미리보기에서 데스크톱과 모바일 폭을 바꿔 봐도 실제 페이지와 똑같이 반응합니다.
+
+로그인 없이도 바로 작성할 수 있도록 초안은 브라우저에 자동 저장하고, 가입하면 그 내용이 그대로 이어지게 했습니다. 입력 검증은 클라이언트와 서버가 같은 zod 스키마를 쓰고, 비밀번호는 bcrypt로 해시해 JWT 세션 쿠키로 로그인 상태를 유지합니다. 서비스 로직은 메모리 저장소와 실제 MongoDB 양쪽에서 같은 테스트로 검증했습니다.
+
+`Next.js` `React` `TypeScript` `Tailwind CSS` `MongoDB` `zod` `Vitest`
+
+[저장소 보기 →](https://github.com/HoGenny/polioo) · [v1 코드](https://github.com/HoGenny/polioo/tree/v1.0.0)
+
+---
+
 <a href="https://github.com/HoGenny/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/portfolio-dark.webp" /><img src="assets/projects/portfolio-light.webp" width="100%" alt="Portfolio: 연구와 프로젝트를 한곳에 모은 개인 사이트. 데스크톱 홈, 연구 데모, 프로젝트 목록, 모바일 홈 화면" /></picture></a>
 
 **연구, 논문, 프로젝트, 이력을 한곳에 모은 개인 포트폴리오 사이트입니다.** 2025년 12월에 처음 만들었고, 연구실 생활을 시작하면서 연구가 가장 먼저 보이도록 2026년 12월에 디자인을 새로 짰습니다.
@@ -158,11 +163,6 @@ v1은 입력을 템플릿에 채워 HTML을 만들고 S3에 올리는 구조라,
 [사이트 보기 →](https://singular-clafoutis-fd1e7b.netlify.app/) · [저장소](https://github.com/HoGenny/portfolio)
 
 ---
-
-<details>
-<summary><strong>그 외 프로젝트</strong></summary>
-
-<br />
 
 <a href="https://github.com/HoGenny/serverless-ai-guestbook"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/guestbook-dark.webp" /><img src="assets/projects/guestbook-light.webp" width="100%" alt="Serverless AI 방명록: Amazon Comprehend로 글의 감정을 분석해 부정적인 글은 게시를 보류하는 방명록. 글 작성 → 감정 분석 → 게시 또는 보류" /></picture></a>
 
