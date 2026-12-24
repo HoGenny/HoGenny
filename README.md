@@ -39,7 +39,7 @@
 <tbody>
 <tr>
 <td align="center" width="96"><b>2026.12</b><br /><sub>Oral</sub></td>
-<td><b>Priority-Weighted Phosphene Allocation to Key Objects and Structural Regions for Retinal Prostheses</b><br />
+<td width="2000"><b>Priority-Weighted Phosphene Allocation to Key Objects and Structural Regions for Retinal Prostheses</b><br />
 <b>H. Shin</b>, H. Kim, J. Kim*<br />
 <sub><i>AICCC 2026</i> · 9th Artificial Intelligence and Cloud Computing Conference · Tokyo, Japan</sub></td>
 </tr>
@@ -47,7 +47,7 @@
 <tbody>
 <tr>
 <td align="center" width="96"><b>2026.06</b><br /><sub>Poster</sub></td>
-<td><b>Automated Rehabilitation Assessment System for Spinal Cord Injured Rats Using DeepLabCut-Based Ladder Test Analysis</b><br />
+<td width="2000"><b>Automated Rehabilitation Assessment System for Spinal Cord Injured Rats Using DeepLabCut-Based Ladder Test Analysis</b><br />
 G. Jung, <b>H. Shin</b>, M. Youn, M. Jeon, C. Baek, J. Kim<br />
 <sub><i>IEIE 2026</i> · 2026년 대한전자공학회 하계종합학술대회</sub></td>
 </tr>
@@ -61,7 +61,7 @@ G. Jung, <b>H. Shin</b>, M. Youn, M. Jeon, C. Baek, J. Kim<br />
 <tbody>
 <tr>
 <td align="center" width="96"><b>YYYY.MM</b><br /><sub>Oral</sub></td>
-<td><b>논문 제목</b><br />
+<td width="2000"><b>논문 제목</b><br />
 <b>H. Shin</b>, 공저자, 교신저자*<br />
 <sub><i>약칭 연도</i> · 학회 정식 명칭 · 도시, 국가</sub></td>
 </tr>
@@ -78,7 +78,7 @@ G. Jung, <b>H. Shin</b>, M. Youn, M. Jeon, C. Baek, J. Kim<br />
 <tbody>
 <tr>
 <td align="center" width="96"><b>2026.12</b><br /><sub>1등</sub></td>
-<td><b>가천대학교 P 프로젝트 최우수상</b><br />
+<td width="2000"><b>가천대학교 P 프로젝트 최우수상</b><br />
 DALM · 닮은 순간을 찾아주는 사진 엽서 앱<br />
 <sub>팀 굿샷 (5인) · 팀장, AI 파트</sub></td>
 </tr>
